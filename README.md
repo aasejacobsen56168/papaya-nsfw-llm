@@ -4,6 +4,8 @@ Papaya 1.0 是一款支持 **NSFW 成人向内容**的语言模型，可用于�
 
 **[前往 Fans 接口接入 · 获取 API Key](https://123vip.fans/#access)**
 
+[Papaya 官方介绍与提示词](https://123vip.fans/papaya)
+
 ## 获取 Papaya API Key
 
 1. 打开 [123vip.fans「接口接入」](https://123vip.fans/#access)，注册或登录。
